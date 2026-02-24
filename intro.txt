@@ -1,0 +1,1 @@
+My name is Pranna Ramanathan Nadar. I am an MCA student learning DevOps tools and Git version control. This repository is created as part of my practical exercise to understand push and pull operations using GitHub.
